@@ -49,7 +49,7 @@ import Navbar from './Navbar.vue'
 import db  from '../firebaseDb'
 import { collection, onSnapshot, doc, deleteDoc, query, where } from 'firebase/firestore'
 const subsCollectionRef = collection(db, 'subscriptions') // Database collection reference
-
+//test
 
 export default {
     name: "List-vue",
